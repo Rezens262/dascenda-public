@@ -96,6 +96,7 @@ can audit sites directly.
 
 - **Claude Desktop:** install the one-click extension — [dascenda.mcpb](https://dascenda.com/downloads/dascenda.mcpb) — and paste your API key.
 - **Any MCP client:** point it at `https://dascenda.com/api/mcp` (Streamable HTTP). Tool: `audit_website(url, model)`.
+- **Run it yourself:** the zero-dependency stdio server lives in [`mcp-server/`](mcp-server/) — registry-ready with [`server.json`](server.json) and [`smithery.yaml`](smithery.yaml).
 
 Details in [docs/mcp.md](docs/mcp.md).
 

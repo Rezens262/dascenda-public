@@ -1,0 +1,31 @@
+{
+  "dxt_version": "0.1",
+  "name": "dascenda",
+  "display_name": "Dascenda — SEO",
+  "version": "1.0.0",
+  "description": "SEO-audit any website right inside Claude — growth score, top issues, and AI-written fixes. Powered by Dascenda.",
+  "author": { "name": "Dascenda", "url": "https://dascenda.com" },
+  "homepage": "https://dascenda.com/developers",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.mjs"],
+      "env": { "DASCENDA_API_KEY": "${user_config.api_key}" }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Dascenda API key",
+      "description": "Create a key and add credits at dascenda.com/developers",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "tools": [
+    { "name": "audit_website", "description": "SEO-audit any website URL — growth score, top issues, and fixes." }
+  ],
+  "keywords": ["seo", "audit", "website", "marketing"]
+}

@@ -1,0 +1,20 @@
+# Smithery config — https://smithery.ai
+# Runs the stdio MCP server in mcp-server/ with the user's Dascenda API key.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: ["apiKey"]
+    properties:
+      apiKey:
+        type: string
+        title: Dascenda API key
+        description: Create a key and add credits at dascenda.com/developers
+  commandFunction: |
+    (config) => ({
+      command: 'node',
+      args: ['mcp-server/index.mjs'],
+      env: { DASCENDA_API_KEY: config.apiKey }
+    })
+  exampleConfig:
+    apiKey: sk_your_dascenda_key

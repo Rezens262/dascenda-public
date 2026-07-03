@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.json",
+  "name": "io.github.rezens262/dascenda-mcp",
+  "description": "SEO-audit any website — growth score, top on-page issues, and AI-written fixes. Powered by Dascenda.",
+  "repository": {
+    "url": "https://github.com/Rezens262/dascenda-public",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://dascenda.com/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dascenda.com/api/mcp"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "dascenda-mcp",
+  "version": "1.0.0",
+  "description": "SEO-audit any website from Claude or any MCP client — growth score, top issues, and AI-written fixes. Powered by Dascenda.",
+  "type": "module",
+  "bin": {
+    "dascenda-mcp": "index.mjs"
+  },
+  "main": "index.mjs",
+  "files": [
+    "index.mjs",
+    "manifest.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "modelcontextprotocol",
+    "seo",
+    "audit",
+    "website",
+    "claude"
+  ],
+  "author": "Dascenda (https://dascenda.com)",
+  "homepage": "https://dascenda.com/developers",
+  "license": "SEE LICENSE IN ../LICENSE.md"
+}
