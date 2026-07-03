@@ -32,13 +32,15 @@ Copy-paste as you go. Tick them off.
 ### 1. Official MCP Registry — `registry.modelcontextprotocol.io`
 The canonical one; many clients read from it. Uses `server.json` (already in this repo root)
 with the GitHub namespace `io.github.rezens262/dascenda-mcp` (auto-verified via GitHub — no DNS needed).
-Publish with the official CLI:
+Publish with the official `mcp-publisher` CLI (it's a binary, **not** an npm package):
 ```bash
-# from the repo root
-npx @modelcontextprotocol/registry-cli publish
-# (authenticate with GitHub when prompted — it verifies the io.github.rezens262 namespace)
+# from the repo root (where server.json lives)
+brew install mcp-publisher      # macOS/Linux
+mcp-publisher login github      # opens browser; verifies the io.github.rezens262 namespace
+mcp-publisher publish           # validates + publishes ./server.json
 ```
-Docs: https://github.com/modelcontextprotocol/registry
+`server.json` is already written, so you can skip `mcp-publisher init`.
+Docs: https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/cli/commands.md
 
 ### 2. Smithery — `smithery.ai`
 Connect the GitHub repo; `smithery.yaml` (in repo root) tells it how to run.
